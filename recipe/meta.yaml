@@ -3,7 +3,7 @@
 
 package:
   name: r-spacyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 226e2569b82b3369c20e6803a6908f09380e268b4a9ce3986cce9c3860d0844d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
